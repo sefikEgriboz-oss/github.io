@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://sefikegriboz.net/</loc>
@@ -6,4 +6,19 @@
   <url>
     <loc>https://sefikegriboz.net/tr/</loc>
   </url>
-</urlset>  
+  <url>
+    <loc>https://sefikegriboz.net/Sefik_Egriboz_E.pdf</loc>
+  </url>
+  <url>
+    <loc>https://sefikegriboz.net/Sefik_Egriboz_A.pdf</loc>
+  </url>
+  <url>
+    <loc>https://sefikegriboz.net/Sefik_Egriboz_T.pdf</loc>
+  </url>
+  <url>
+    <loc>https://sefikegriboz.net/Sefik_Egriboz_P.pdf</loc>
+  </url>
+  <url>
+    <loc>https://sefikegriboz.net/Sefik_Egriboz_G.pdf</loc>
+  </url>
+</urlset>
